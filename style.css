@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: lightblue;
+
+}
+
+h1 {
+    margin-top: 50px;
+    color: blue;
+}
+
+/* Contenedor principal */
+  .contenedor {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: 10px auto;
+    background-color: burlywood;
+    border: 2px solid #000;
+  }
+
+  /* Caja central */
+  .caja {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 50px;
+    height: 50px;
+    background-color: tomato;
+    transform: translate(-50%, -50%);
+    animation-name: colores;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+  }
+
+  /* Cuadro que gira alrededor */
+  .caja2 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 50px;
+    height: 50px;
+    background-color: royalblue;
+    transform: rotate(0deg) translateX(100px) rotate(0deg);
+    animation: girar 4s linear infinite;
+  }
+
+  @keyframes colores {
+    0% {
+        background-color: royalblue;
+    }
+    25% {
+        background-color: red;
+    }
+    50% {
+        background-color: green;
+    }
+    75% {
+        background-color: yellow;
+    }
+    100% {
+        background-color: blue;
+    }
+    }
+
+
+  /* Animación para girar alrededor */
+  @keyframes girar {
+    0% {
+      transform: rotate(0deg) translateX(150px) rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg) translateX(150px) rotate(-360deg);
+    }
+  }
